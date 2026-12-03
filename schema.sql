@@ -1,4 +1,4 @@
-CREATE TABLE IF NOT EXISTS lotes_semillas CHARACTER SET utf8mb4
+CREATE DATABASE lotes_semillas CHARACTER SET utf8mb4;
 USE lotes_semillas;
 
 CREATE TABLE IF NOT EXISTS lotes (
